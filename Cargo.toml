@@ -1,0 +1,22 @@
+[package]
+name = "i8251a"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["The pc98kit Authors"]
+description = "Pure Rust, zero-dependency, no_std model of the Intel i8251A USART, PC-98 i8253 PIT channel 2 baud rate generator, and PC-98 INT 19h buffered RS-232C layer"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/JidouGhost-TL/i8251a-rs"
+homepage = "https://github.com/JidouGhost-TL/i8251a-rs"
+keywords = ["i8251a", "usart", "serial", "pc98", "rs232"]
+categories = ["emulators", "hardware-support", "no-std"]
+
+[dependencies]
+
+[features]
+default = ["std"]
+std = ["alloc"]
+alloc = []
+
+[dev-dependencies]
